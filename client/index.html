@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShelfShare</title>
+<style>
+  body { font: 16px/1.5 Georgia, serif; max-width: 38rem; margin: 2rem auto; padding: 0 1rem; background: #eef2f0; color: #17332b; }
+  input, button { font: inherit; padding: .35rem .6rem; }
+  form { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+  li { display: flex; gap: .5rem; align-items: center; background: #fff; border-left: .5rem solid #2f7d62; padding: .5rem; margin-bottom: .4rem; }
+  li.lent { border-color: #b4472f; }
+  li span { flex: 1; }
+  ul { padding: 0; }
+  #message { color: #a12d18; min-height: 1.5em; }
+</style>
+<h1>ShelfShare</h1>
+<form id="form">
+  <input id="title" placeholder="Title" aria-label="Title">
+  <input id="author" placeholder="Author" aria-label="Author">
+  <label><input type="checkbox" id="available" checked> Available</label>
+  <button id="save">Add book</button>
+  <button type="reset">Clear</button>
+</form>
+<p id="message" role="alert"></p>
+<input id="search" placeholder="Search title or author" aria-label="Search">
+<ul id="list"></ul>
+<script src="app.js"></script>
