@@ -3,7 +3,7 @@ A shared shelf that shows which books can be borrowed.
 Team: Marzhan Askarova, Aigerim Karsakbay, Niyalov Erkebulan.
 
 ## Run
-Node.js 18+. Inside `server/`: `npm ci`, then `npm run dev` (or `npm start`). Port 3000, or set `PORT`.
+Node.js 18.11+. Inside `server/`: `npm ci`, then `npm run dev` (or `npm start`). Port 3000, or set `PORT`.
 Open http://localhost:3000.
 
 ## Endpoints
