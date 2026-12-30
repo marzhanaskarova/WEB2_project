@@ -1,6 +1,6 @@
 # ShelfShare
 A shared shelf that shows which books can be borrowed.
-Team: Marzhan Askarova, Aigerim Karsakbay, Niyalov Erkebulan.
+Team: Marzhan Askarova, Aigerim Karsakbay, Niyalov Yerkebulan.
 
 ## Run
 Node.js 18+. Inside `server/`: `npm ci`, then `npm run dev` (or `npm start`). Port 3000, or set `PORT`.
